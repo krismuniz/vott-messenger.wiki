@@ -1,1 +1,1 @@
-[Vott for Messenger](https://www.npmjs.com/package/vott-messenger) - Kristian Muñiz (c) 2016
+[Vott for Messenger](https://www.npmjs.com/package/vott-messenger) - Kristian Muñiz (c) 2016 - MIT License
