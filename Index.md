@@ -1,1 +1,0 @@
-# Vott for Messenger Guide
