@@ -5,5 +5,3 @@
 * Adding Persistence Layers
 * Adding Middleware
 * Adding Plugins
-
-### Reference
