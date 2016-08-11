@@ -1,4 +1,4 @@
-Assuming you’ve already installed [Node.js](https://nodejs.org/), create a directory to hold your bot's source code, and make that your working directory:
+Assuming you’ve already installed [Node.js](https://nodejs.org/), go to your terminal and create a directory to hold your bot's source code, and make that your working directory:
 ```bash
 $ mkdir my-bot
 $ cd my-bot
