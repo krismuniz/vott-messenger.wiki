@@ -1,1 +1,0 @@
-[The MIT License](https://opensource.org/licenses/MIT) – [Kristian Muñiz](https://www.krismuniz.com) (c) 2016
