@@ -13,7 +13,7 @@ Create a new `Vott` class. Takes a `config` object as a parameter.
 
 #### Syntax:
 ```js
-new MessengerBot([config])
+new MessengerBot(config)
 ```
 
 #### Parameters:
