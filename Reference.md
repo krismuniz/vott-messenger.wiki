@@ -64,9 +64,11 @@ The name of the event to handle.
 **callback** `{Function}`  
   The function to be executed when the event of the type `eventType` is received.  
   It should take the following two arguments:
-  0. **bot** `{MessengerBot Object}`  
+  
+  1. **bot** `{MessengerBot Object}`  
     A reference to the bot instance.
-  0. **event** `{Object}`  
+
+  2. **event** `{Object}`  
     The object of the received event.
 
 #### Quick Example:
@@ -93,11 +95,14 @@ Type of event hook.
 
 **callback1 ... callbackN** `{Function}`  
   Middleware function(s) to be executed before continuing the event flow. Callbacks should take the following three arguments:
-  0. **bot** `{MessengerBot Object}`  
+
+  1. **bot** `{MessengerBot Object}`  
     A reference to the bot instance.
-  0. **event** `{Object}`  
+
+  2. **event** `{Object}`  
     The object of the intercepted event.
-  0. **next** `{Function}`  
+
+  3. **next** `{Function}`  
     The function that should be called to continue the event flow.
 
 #### Quick Example:
@@ -165,7 +170,8 @@ The source event (contains the `user` to start a conversation with).
 
 **callback** `{Function}`  
   The function that handles the conversation flow. Takes one argument:
-  0. **chat** `{Conversation Object}`  
+
+  1. **chat** `{Conversation Object}`  
     A reference to the conversation instance. Use this to control the conversation flow. [Read more.](#)
 
 ### MessengerBot#start
