@@ -29,7 +29,7 @@ Contains the [configuration options](#configuration-options) for created `Messen
 | `verify_token` | String | Your verify token; used to prove the authenticity of your webhook endpoint | none (**required**)
 | `endpoint` | String | The endpoint where you will receive webhooks from Facebook | `'/facebook/receive'`
 | `port` | Number | The port where your server will listen for connections | `8080`
-| `autostart` | Boolean | Determines wether the bot starts automatically or not | `true`
+| `autostart` | Boolean | Determines whether the bot starts automatically or not | `true`
 | `tick_interval` | Number | Time interval (in miliseconds) between messages | `1000`
 | `max_thread_age` | Number | Maximum age per thread (in miliseconds) | `1800000`
 
